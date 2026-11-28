@@ -1,0 +1,26 @@
+fungsi github:
+1. tempat simpan source code aplikasi
+2. kolaborasi antar developer
+
+cara kerja github:
+1. ngoding di laptop (local)
+2. kirim ke repo github
+3. team harus di invite ke repo github
+4. menarik kiriman terbaru
+
+
+menghubungkan repo local dengan repo github:
+1. buat repo baru di github
+2. git init repo lokal
+3. git remote add origin https://github.com/AjiKowiyu/jfd-2026-express-basic.git
+
+
+cara mengirim update ke github:
+1. Add		: git add .
+2. Commit	: git commit -m "pesan komit anda"
+3. Push		: git push
+analogi:
+tujuan mau kerja
+1. Add		: keluar dari rumah & sudah menyalakan motor/mobil
+2. Commit	: OTW & sampai ke gedung kantor
+3. Push		: Masuk/Absen
